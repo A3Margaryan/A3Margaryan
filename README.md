@@ -49,3 +49,25 @@ Familiar with Windows
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=A3Margaryan&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true" alt="GitHub activity graph" />
 
+
+---
+
+### GitHub Statistics
+
+<div align="center">
+
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=A3Margaryan&theme=github_dark" alt="GitHub statistics" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=A3Margaryan&theme=github_dark" alt="Languages by repository" />
+
+</div>
+
+---
+
+### Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/A3Margaryan/A3Margaryan/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/A3Margaryan/A3Margaryan/output/snake.svg">
+  <img alt="Contribution snake animation" width="100%" src="https://raw.githubusercontent.com/A3Margaryan/A3Margaryan/output/snake.svg">
+</picture>
+
