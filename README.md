@@ -71,3 +71,15 @@ Familiar with Windows
   <img alt="Contribution snake animation" width="100%" src="https://raw.githubusercontent.com/A3Margaryan/A3Margaryan/output/snake.svg">
 </picture>
 
+
+---
+
+### Connect with Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/aren-margaryan-9491b9417/">
+  <img src="https://skillicons.dev/icons?i=linkedin" width="48" alt="LinkedIn" />
+</a>
+
+</div>
