@@ -2,7 +2,7 @@
 
 # Aren Margaryan
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1500&color=58A6FF&center=true&vCenter=true&width=500&lines=Information+Security+Student;C+%7C+C%2B%2B+%7C+Assembly;Exploring+Algorithms+and+Development+Tools" alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1500&color=C084FC&center=true&vCenter=true&width=500&lines=Information+Security+Student;C+%7C+C%2B%2B+%7C+Assembly;Exploring+Algorithms+and+Development+Tools" alt="Animated introduction" />
 
 </div>
 
@@ -47,7 +47,7 @@ Familiar with Windows
 
 ### GitHub Activity
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=A3Margaryan&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true" alt="GitHub activity graph" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=A3Margaryan&bg_color=180D21&color=A855F7&line=A855F7&point=E9D5FF&area=true&hide_border=true" alt="GitHub activity graph" />
 
 
 ---
@@ -56,8 +56,8 @@ Familiar with Windows
 
 <div align="center">
 
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=A3Margaryan&theme=github_dark" alt="GitHub statistics" />
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=A3Margaryan&theme=github_dark" alt="Languages by repository" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=A3Margaryan&theme=dracula" alt="GitHub statistics" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=A3Margaryan&theme=dracula" alt="Languages by repository" />
 
 </div>
 

@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
-  <rect width="48" height="48" rx="10" fill="#242938"/>
+  <rect width="48" height="48" rx="10" fill="#330938"/>
   <path d="M10 12 H38 M10 36 H38"
-        stroke="#58A6FF" stroke-width="2" stroke-linecap="round"/>
+        stroke="#C084FC" stroke-width="2" stroke-linecap="round"/>
   <text x="24" y="30" text-anchor="middle"
         font-family="monospace" font-weight="bold"
-        font-size="16" fill="#58A6FF">ASM</text>
+        font-size="16" fill="#C084FC">ASM</text>
 </svg>
